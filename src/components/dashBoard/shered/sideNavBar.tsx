@@ -1,19 +1,14 @@
 
 import Link from "next/link";
 import {
-  LayoutDashboard,
+  
   Users,
   Building2,
-  UserCog,
-  Settings,
-  BarChart3,
-  Package,
-  ShoppingBag,
-  ClipboardList,
-  User,
-  Store,
-  Truck,
-  ShieldCheck,
+  CalendarCheck,
+  UserCircle,
+  PlusCircle,
+  BriefcaseBusiness,
+  
 } from "lucide-react";
 
 import {
@@ -41,9 +36,9 @@ import { headers } from "next/headers";
 const NAV_LINKS = {
   admin: [
     {
-      title: "Overview",
-      url: "/dashBoard/admin",
-      icon: LayoutDashboard,
+      title: "Bookings",
+      url: "/dashBoard/admin/bookings",
+      icon: CalendarCheck,
     },
     {
       title: "Users",
@@ -51,100 +46,55 @@ const NAV_LINKS = {
       icon: Users,
     },
     {
-      title: "Branch Managers",
-      url: "/dashBoard/admin/branch-managers",
-      icon: UserCog,
-    },
-    {
       title: "Branches",
       url: "/dashBoard/admin/branches",
       icon: Building2,
     },
     {
-      title: "Inventory",
-      url: "/dashBoard/admin/inventory",
-      icon: Package,
+      title: "Services",
+      url: "/dashBoard/admin/services",
+      icon: BriefcaseBusiness,
     },
     {
-      title: "Reports",
-      url: "/dashBoard/admin/reports",
-      icon: BarChart3,
-    },
-    {
-      title: "Settings",
-      url: "/dashBoard/admin/settings",
-      icon: Settings,
+      title: "Profile",
+      url: "/dashBoard/admin/profile",
+      icon: UserCircle,
     },
   ],
 
   branchManager: [
     {
-      title: "Overview",
-      url: "/dashBoard/branch-manager",
-      icon: LayoutDashboard,
+      title: "Bookings",
+      url: "/dashBoard/branchManager/bookings",
+      icon: CalendarCheck,
     },
     {
-      title: "Staff Management",
-      url: "/dashBoard/branch-manager/staff",
-      icon: Users,
+      title: "Add Service",
+      url: "/dashBoard/branchManager/add-service",
+      icon: PlusCircle,
     },
     {
-      title: "Inventory",
-      url: "/dashBoard/branch-manager/inventory",
-      icon: Package,
+      title: "Services",
+      url: "/dashBoard/branchManager/services",
+      icon: BriefcaseBusiness,
     },
     {
-      title: "Orders",
-      url: "/dashBoard/branch-manager/orders",
-      icon: ShoppingBag,
-    },
-    {
-      title: "Suppliers",
-      url: "/dashBoard/branch-manager/suppliers",
-      icon: Truck,
-    },
-    {
-      title: "Reports",
-      url: "/dashBoard/branch-manager/reports",
-      icon: BarChart3,
-    },
-    {
-      title: "Settings",
-      url: "/dashBoard/branch-manager/settings",
-      icon: Settings,
+      title: "Profile",
+      url: "/dashBoard/branchManager/profile",
+      icon: UserCircle,
     },
   ],
 
   user: [
     {
-      title: "Overview",
-      url: "/dashBoard",
-      icon: LayoutDashboard,
+      title: "Bookings",
+      url: "/dashBoard/user/bookings",
+      icon: CalendarCheck,
     },
     {
-      title: "My Orders",
-      url: "/dashBoard/orders",
-      icon: ShoppingBag,
-    },
-    {
-      title: "Products",
-      url: "/dashBoard/products",
-      icon: Store,
-    },
-    {
-      title: "My Activity",
-      url: "/dashBoard/activity",
-      icon: ClipboardList,
-    },
-    {
-      title: "My Profile",
-      url: "/dashBoard/profile",
-      icon: User,
-    },
-    {
-      title: "Settings",
-      url: "/dashBoard/settings",
-      icon: Settings,
+      title: "Profile",
+      url: "/dashBoard/user/profile",
+      icon: UserCircle,
     },
   ],
 };
@@ -169,18 +119,26 @@ export async function DashBoardSidebar() {
     <Sidebar>
       {/* Header */}
       <SidebarHeader className="border-b px-4 py-4">
-        <Link
-          href="/"
-          className="flex items-center gap-2"
-        >
-          <div className="flex size-9 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-            <ShieldCheck className="size-5" />
+       <Link href={'/'}>
+          <div className="relative z-10">
+            <div className="flex items-center gap-3">
+              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-cyan-400 text-2xl font-black text-[#071a2c]">
+                W
+              </div>
+
+              <div>
+                <h1 className="text-2xl font-extrabold tracking-tight">
+                  Wash<span className="text-cyan-400">Pro</span>
+                </h1>
+
+                <p className="text-xs tracking-[3px] text-slate-400">
+                  PREMIUM CAR CARE
+                </p>
+              </div>
+            </div>
           </div>
 
-          <span className="text-xl font-bold tracking-tight">
-            YourBrand
-          </span>
-        </Link>
+         </Link>
       </SidebarHeader>
 
       {/* Navigation */}

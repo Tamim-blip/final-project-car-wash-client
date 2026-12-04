@@ -224,6 +224,7 @@ setImgLink(imgURL)
             title : "Sign up failed!"
         })
    }
+   console.log(error)
   };
 
   // Google signup

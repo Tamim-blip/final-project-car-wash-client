@@ -16,17 +16,23 @@ export const auth = betterAuth({
               type: ['admin', 'user', 'branchManager'],
               input: false,
               defaultValue  : "user"
-            } 
+            } ,
+            branch : {
+              type : ["Dhaka", "Barishal", "Khulna", "Sylhet", "Chittagong"],
+              input : false,
+              required : false,
+              defaultValue : "Dhaka"
+            }
         }
     },
 
    emailAndPassword: { 
     enabled: true, 
   }, 
-  socialProviders: { 
-    github: { 
-      clientId: process.env.GITHUB_CLIENT_ID as string, 
-      clientSecret: process.env.GITHUB_CLIENT_SECRET as string, 
-    }, 
-  }, 
+  // socialProviders: { 
+  //   github: { 
+  //     clientId: process.env.GITHUB_CLIENT_ID as string, 
+  //     clientSecret: process.env.GITHUB_CLIENT_SECRET as string, 
+  //   }, 
+  // }, 
 });

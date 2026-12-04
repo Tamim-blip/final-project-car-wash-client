@@ -25,18 +25,18 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
-import { signOut, useSession } from "@/lib/auth-client";
-import { auth } from "@/lib/auth";
+import {  useSession } from "@/lib/auth-client";
+
 import { NavDropDown } from "./navBarDropDown";
 
-const PHONE_DISPLAY = "+880170678-5160";
-const PHONE_HREF = "tel:+8801706785160";
-const WHATSAPP_HREF = "https://wa.me/8801706785160";
+const PHONE_DISPLAY = "+8801796223229";
+const PHONE_HREF = "tel:+8801796223229";
+const WHATSAPP_HREF = "https://wa.me/8801796223229";
 const ACCOUNT_HREF = "#account";
 const BOOKING_HREF = "#book";
 
 const NAV_LINKS = [
-  { label: "Services", href: "#services", icon: Grid2x2 },
+  { label: "Services", href: "/services", icon: Grid2x2 },
   { label: "Compare", href: "#compare", icon: Scale },
   { label: "About Us", href: "#about", icon: Info },
 ] as const;
